@@ -1,103 +1,80 @@
 {
-  "username": "[USERNAME]",
-  "shortName": "[NAME]",
-  "role": "[e.g. Full stack developer who builds cinematic portfolio sites]",
-  "location": "[CITY, COUNTRY]",
+  "username": "tahirdotdev-tdd",
+  "shortName": "Tahir",
+  "role": "Android developer who builds pure android apps, Lahore, Pakistan",
+  "location": "Lahore, Pakistan",
   "photo": "profile/photo.jpg",
   "font": "profile/fonts/JetBrainsMono-Regular.ttf",
   "about": [
     {
-      "message": "[what you're building now / today]",
-      "date": "[TODAY]"
+      "message": "Lost and Found App for Campus",
+      "date": "01/12/2026"
     },
     {
-      "message": "[what you're learning / this week]",
-      "date": "[THIS WEEK]"
+      "message": "Kotlin / Jetpack / Pure Android",
+      "date": "learning..."
     },
     {
-      "message": "[something you shipped / last month]",
-      "date": "[LAST MONTH]"
+      "message": "Algorythms",
+      "date": "Last Month"
     },
     {
-      "message": "[when you started / 2024]",
-      "date": "[2024]"
+      "message": "Started in November",
+      "date": "25/11/2026"
     }
   ],
   "stack": [
     { "name": "JavaScript", "icon": "javascript" },
     { "name": "TypeScript", "icon": "typescript" },
     { "name": "Node.js", "icon": "nodedotjs" },
-    { "name": "React", "icon": "react" },
-    { "name": "Next.js", "icon": "nextdotjs" },
-    { "name": "Tailwind", "icon": "tailwindcss" },
     { "name": "Python", "icon": "python" },
-    { "name": "PostgreSQL", "icon": "postgresql" },
-    { "name": "MongoDB", "icon": "mongodb" },
-    { "name": "Redis", "icon": "redis" },
-    { "name": "Docker", "icon": "docker" },
     { "name": "Git", "icon": "git" },
     { "name": "GitHub", "icon": "github" },
     { "name": "Linux", "icon": "linux" },
     { "name": "Figma", "icon": "figma" },
-    { "name": "GraphQL", "icon": "graphql" }
+    { "name": "SQL", "icon": "sql" }
   ],
   "projects": [
     {
-      "name": "[PROJECT_1_NAME]",
-      "link": "[PROJECT_1_LINK]",
-      "description": "[One-sentence description of project 1]",
-      "language": "TypeScript",
+      "name": "Algorythms",
+      "link": "algo-rythms.vercel.app",
+      "description": "Learn DSA visually",
+      "language": "HTML | CSS | JS | TS",
       "languageColor": "#3178C6",
-      "tags": ["[tag1]", "[tag2]", "[tag3]"]
+      "tags": ["appdev", "webdev", "dsa"]
     },
     {
-      "name": "[PROJECT_2_NAME]",
-      "link": "[PROJECT_2_LINK]",
-      "description": "[One-sentence description of project 2]",
-      "language": "JavaScript",
+      "name": "Alive ASCII",
+      "link": "alive-ascii.vercel.app",
+      "description": "Turn your images to alive ASCII GIF",
+      "language": "HTML | CSS | JS | TS",
       "languageColor": "#F1E05A",
-      "tags": ["[tag1]", "[tag2]"]
-    },
-    {
-      "name": "[PROJECT_3_NAME]",
-      "link": "[PROJECT_3_LINK]",
-      "description": "[One-sentence description of project 3]",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "tags": ["[tag1]", "[tag2]", "[tag3]"]
-    },
-    {
-      "name": "[PROJECT_4_NAME]",
-      "link": "[PROJECT_4_LINK]",
-      "description": "[One-sentence description of project 4]",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "tags": ["[tag1]", "[tag2]"]
+      "tags": ["webdev", "appdev"]
     }
   ],
   "links": [
     {
       "label": "Instagram",
-      "handle": "[@instagram]",
-      "url": "[INSTAGRAM_URL]",
+      "handle": "[@tahirhassan_hafiz]",
+      "url": "instagram.com/tahirhassan_hafiz",
       "icon": "instagram"
     },
     {
       "label": "GitHub",
-      "handle": "@[USERNAME]",
-      "url": "https://github.com/[USERNAME]",
+      "handle": "@tahirdotdev-tdd",
+      "url": "https://github.com/tahirdotdev-tdd/",
       "icon": "github"
     },
     {
       "label": "LinkedIn",
-      "handle": "[linkedin]",
-      "url": "[LINKEDIN_URL]",
+      "handle": "tahirhassan-hafiz",
+      "url": "https://linkedin.com/in/tahirhassan-hafiz",
       "icon": "linkedin"
     },
     {
       "label": "Email",
-      "handle": "[EMAIL]",
-      "url": "mailto:[EMAIL]",
+      "handle": "chatwithme2344@gmail.com",
+      "url": "mailto:chatwithme2344@gmail.com",
       "icon": "email"
     }
   ],
