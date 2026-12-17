@@ -1,7 +1,7 @@
 {
   "username": "tahirdotdev-tdd",
   "shortName": "Tahir",
-  "role": "Android developer who builds pure android apps, Lahore, Pakistan",
+  "role": "Android developer who builds pure android apps",
   "location": "Lahore, Pakistan",
   "photo": "profile/photo.jpg",
   "font": "profile/fonts/JetBrainsMono-Regular.ttf",
@@ -37,7 +37,7 @@
   "projects": [
     {
       "name": "Algorythms",
-      "link": "algo-rythms.vercel.app",
+      "link": "https://algo-rythms.vercel.app",
       "description": "Learn DSA visually",
       "language": "HTML | CSS | JS | TS",
       "languageColor": "#3178C6",
@@ -45,7 +45,7 @@
     },
     {
       "name": "Alive ASCII",
-      "link": "alive-ascii.vercel.app",
+      "link": "https://alive-ascii.vercel.app",
       "description": "Turn your images to alive ASCII GIF",
       "language": "HTML | CSS | JS | TS",
       "languageColor": "#F1E05A",
