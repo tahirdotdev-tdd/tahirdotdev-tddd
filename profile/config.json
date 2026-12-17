@@ -1,0 +1,124 @@
+{
+  "username": "[USERNAME]",
+  "shortName": "[NAME]",
+  "role": "[e.g. Full stack developer who builds cinematic portfolio sites]",
+  "location": "[CITY, COUNTRY]",
+  "photo": "profile/photo.jpg",
+  "font": "profile/fonts/JetBrainsMono-Regular.ttf",
+  "about": [
+    {
+      "message": "[what you're building now / today]",
+      "date": "[TODAY]"
+    },
+    {
+      "message": "[what you're learning / this week]",
+      "date": "[THIS WEEK]"
+    },
+    {
+      "message": "[something you shipped / last month]",
+      "date": "[LAST MONTH]"
+    },
+    {
+      "message": "[when you started / 2024]",
+      "date": "[2024]"
+    }
+  ],
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Python", "icon": "python" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "GraphQL", "icon": "graphql" }
+  ],
+  "projects": [
+    {
+      "name": "[PROJECT_1_NAME]",
+      "link": "[PROJECT_1_LINK]",
+      "description": "[One-sentence description of project 1]",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["[tag1]", "[tag2]", "[tag3]"]
+    },
+    {
+      "name": "[PROJECT_2_NAME]",
+      "link": "[PROJECT_2_LINK]",
+      "description": "[One-sentence description of project 2]",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["[tag1]", "[tag2]"]
+    },
+    {
+      "name": "[PROJECT_3_NAME]",
+      "link": "[PROJECT_3_LINK]",
+      "description": "[One-sentence description of project 3]",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["[tag1]", "[tag2]", "[tag3]"]
+    },
+    {
+      "name": "[PROJECT_4_NAME]",
+      "link": "[PROJECT_4_LINK]",
+      "description": "[One-sentence description of project 4]",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "tags": ["[tag1]", "[tag2]"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "[@instagram]",
+      "url": "[INSTAGRAM_URL]",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@[USERNAME]",
+      "url": "https://github.com/[USERNAME]",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "[linkedin]",
+      "url": "[LINKEDIN_URL]",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "handle": "[EMAIL]",
+      "url": "mailto:[EMAIL]",
+      "icon": "email"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F1E2DD", "#FADAD5", "#F7C6BF", "#F3A39A", "#F08A80", "#E1141A", "#9A0B10"],
+      "sweep": "#FFFFFF"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#3D0C10", "#5A0D12", "#7A0F15", "#9A1218", "#E1141A", "#FF5A5E"],
+      "sweep": "#FFD4D6"
+    }
+  }
+}
