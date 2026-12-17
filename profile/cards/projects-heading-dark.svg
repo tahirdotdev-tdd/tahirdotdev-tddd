@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="68" viewBox="0 0 1280 68" role="img" aria-label="Projects">
+  <title>Projects</title>
+  <style>
+    @font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400;
+  src: url("data:font/woff2;base64,d09GMgABAAAAAAQ8ABAAAAAACIAAAAPgAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhxKBmA/U1RBVF4AVBEICoVAhEwLFgABNgIkAxYEIAWEPgcgDAcb2AZRVFHCyH4mlCljPBbLK0PUIhaxCHO97SL/XMT3IojWyurZfcgFARUwKrLRgJJdLJOKQskWAPb/5rJfRseqnAUOziwhJe2hJnD3/HkgRUKVUNZe/5clFt5utDdsbqSgJoVTmlX7/++d/v8p/BrXxUSijKP33onmxLFtLwsoSij+1Bz0rTFBNycWUN5SuyDthPjs6gLVAEkIlUKgpJlmYpzB5oNhORRAoKSdPhIneXJjmm/AJJ+JnGXpGg/DAIt8pivD5coEHszT/J79IFfameYCmOB1jsUgiVEAiSoa2bCX8WMA3DKWL/v7/4Lsb3RrBXH8xTWpQ3qMVhf8ikoJ9WRoJ20vlvgerNuSrvXUFDpooFwmpKgFAhlS5LGfdA0J5sZigLgDiiazrAo/OjcKqHbhuNxYehYuvgKAdfK8V9worheXi/PFOaG5ToiCmqAE6qE6nhCdADkghJBCOs6SWmWNz85OTtiwOTzZ18urqx7O6+uxuryEUl6N/gtI73Ksrnvau7gY04BqEFOE5cw9jRxgxxBWuaYBkqwywCixoFIiDlyjTqyEa51TWn3h0YhPLGnWjSOoVwSAusesxv8kFIjk/stLmNcxoCTn5VkP5vlYnYIdJ45X/4Dw7+jL39x/iBGcEssSyIJl8WUejJMSaRxFGA6TJEaMlcELOgSYCCdNkDcKubtPHuv9hnujz+qBCbsHQiGiNZg4zmDS/vrsGRneDwTYHsEJscQcK4kniIdcvRVhgYQYucjMzliYwUlq2AW53BC7+6/LyhRJjBSptI/uw87TD6TBRDMGI/mBcYP3KC2Tx1mLrYzmPrKVV3JB8ey5SmvQkFq96jkQI6YCoQxPRJQWVssaaOXOHvqdWbYsuqpmUhZIilCqW4FQRMFRpIZTSnYJdJhdMS066xZKGc6J7Sh+1/Pac/eFrtdkrwgX8UqWBZVL0iVXonD5AwikAXmHd69OJqeGfRvOspfw5NGJQ+Hqjx98/qX+f5EfzP6iXALBv9LnpziCf++aCM13ijQXIkJyds0VE2OidFmgFJds9kO5xnqZhKp2ykReBdf83CE08xSSGu5BZpiDkOtmNZRpYqK4XBdtJIJqGuhyG8iFmqop/VO1lDBdU11agxkvraYsKyivrKiEZ5HHwzrSyhq67JoamnZNl1ckqEnrCMjr6CpraljVRw999NZbX7caS1kt1WivocbDyMvLQe0XFms1tTzU+SJ5qqpX72hlJkbl63kyn6k6mirysnirRhPwSpo6UqpONvvyWro0euppjTLuhwgy9qzQVEdc0CjxXfemTCNfEQlC5KUodqp/DwAAAA==") format("woff2");
+}
+    * { box-sizing: border-box; }
+    text { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    
+    .hsq { animation: hPulse 10s ease-in-out infinite both; }
+    @keyframes hPulse {
+      0% { opacity: 0.2; }
+      15%, 85% { opacity: 1; }
+      95%, 100% { opacity: 0.2; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="1278.5" height="66.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  
+    <text x="42" y="40" font-size="16" fill="#FBF3EC">PROJECTS</text>
+    <rect class="hsq" style="animation-delay:0.00s" x="1146" y="27" width="12" height="12" rx="2.5" fill="#24100F"/><rect class="hsq" style="animation-delay:0.12s" x="1164" y="27" width="12" height="12" rx="2.5" fill="#5A0D12"/><rect class="hsq" style="animation-delay:0.24s" x="1182" y="27" width="12" height="12" rx="2.5" fill="#9A1218"/><rect class="hsq" style="animation-delay:0.36s" x="1200" y="27" width="12" height="12" rx="2.5" fill="#E1141A"/><rect class="hsq" style="animation-delay:0.48s" x="1218" y="27" width="12" height="12" rx="2.5" fill="#FF5A5E"/>
+  
+  
+</svg>

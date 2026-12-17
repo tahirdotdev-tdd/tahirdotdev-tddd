@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="84" viewBox="0 0 296 84" role="img" aria-label="LinkedIn">
+  <title>LinkedIn</title>
+  <style>
+    @font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400;
+  src: url("data:font/woff2;base64,d09GMgABAAAAAAVwABAAAAAAC1wAAAUTAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiYbHhyCegZgP1NUQVReAHQRCAqHbIYHCywAATYCJANUBCAFhD4HIAwHGzEJyJ4FTpkvOp6UWtXKJU7xS4qvwf//7/e/ufbZ147cL6JIiD8hYgkqHhmk9yqJSKJk0Ub7oZAtFJoZ/HvWvEJZASctlRVTXJstfJD0aYaH7/dr5741C9UETWQNyarX/ZlQmS2FSqRaYrppC0tpCfo8x1LvX5S1V4pc64keHkb2Kur53ohGmdRWgsPZgDab+I7cPRzAC1wbph6IQAYAIpGoiiAeLhAtCkB2c4urIOGA/9wa0LmnHW/i+ogZYzPAyTxyQBeFQAYi5SK2ipQmhFNGZ0PUeXK938yo0MEDkAgcKKm1eGjyxy3X5hnCoEquKD7+3hHtkFV8tcbkQF4jxiULuu2SqOUzIjyl3F/bQCwvEeIU5Qit2t2cwDPJ0S4Ei0GJmIYiFCQnpUl8kEAig9thJslcMdaEh6/HNIL6viIVT3fIDAhhc14dwNnsbB0hLfoAho5vLhee2Qb4os2Q+7u4Q/LASFgFuXp+H2xoj2CVkN4U4pbHbeJdqDU2AvhTdAxxRrZ5EdktFqOcgnCXheslYA8AhuatOgL0CGAg7BxQxhG4+5Mu+NyqAsUaNVNh6Rj+ORiAkqi9kPvAHeD2cTu47dxybgm3NLIaBJAVzfwDaAGYAuAgMAOqgw4AtoFFXmMM7I/II4a6ADR4OHJxpveLsjIy3fp93BddUtKDc1Kqogoxn9D05G9zb36PkOF9avJdTGs1hPKoeGhwp2byfUKG92ST7sDgc4aD23ntLuT2DGry9WDqzkcjjZbaOkJIFNv0KEs3qbp6WY0Mxdh7Gz44SukiaXxWR6qG4a2Fd6dDMUUsJq4H1USlOgs9H/IW7K8jUX9TRhKTquI4IntlJFbVyEN26IfeDMX6/d7z9kXJCYOqcGyySt03qX4w6RgZeZyafBQjHlh6bqe59LjkdWH9M6GQBlW5otS3rGxV6CuzKwp6eXiQISsaHmHdPHpX5EeWdOmd02teLybfpWtGVp95fcYivpLRlt6hpXct2qE592fgtuY+TE1H9bmye3b4qmyQZNvKozMjM/rk9OqZkZMRKMT1vdM30YI7tzRa/8xvX/5KfUB4OJhd/lX7Df3X8yKjc5LfHaTde4fVhGyn0TRsYN0jMkpycyoZVZ2lQdP9facufbL6tOBKtuVb+WKHxeWYm2Ut37agBZfsIzDRrtnSsOV1dCCE/a/VGUz4eUWGkXhzdWBFkh2SMaHN35JxIJsiWaHKKzr12vdFVZu1HefHOJhHBkg6vmrYek+J7ll5tEP0pZFbJolfRPxlaEVgEB0aSgcFVkA0RARqE62qv49wWTig5075ScEqXAdbCtLsQ/6dcrNIPb8XBNiGM8Phf+zc47eEH34B397WLcru/3fj86+u/+/kZ/H/AjUDIHwZUb+ZoP+bvgMIv30q1aFBg4VVVzVaEYQmXCXMo//6S/93OQlM0/8fVvjPAHz/LiAwFQdgsIfovIcFBpIX+JTvgA9+VhJZ9ERievuSYM8siTusr6Qyr1hcOyhMQ5BNS5zevmSELP6nRpGBK4z0GAYFbBg6LIVaKiw1DZtCKjaZLBgsA6sSRgZGiWgqanY6DIsaKhZWLCODEGmSpEmVuj4SIrWFeFbsKd0VytT99PmNpZ84O4uRyUCWN9rvGkiJciGqOlAt487HlbMwaqeiWHtcBjsbDSMLKBCz53U2JlbdJEumxk5+nZ1cEgUjveQTtpr83kYsPt+2/yppgAx8E9zYHYKpAAAA") format("woff2");
+}
+    * { box-sizing: border-box; }
+    text { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    
+    .btn { animation: btnIn 11s ease-in-out infinite both; }
+    @keyframes btnIn {
+      0% { opacity: 0.25; }
+      14%, 85% { opacity: 1; }
+      95%, 100% { opacity: 0.25; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="294.5" height="82.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  
+    <g class="btn" style="animation-delay:0.28s">
+      <rect x="20" y="20" width="44" height="44" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <g transform="translate(28, 28)"><svg viewBox="0 0 24 24" width="28" height="28" style="color:#E1141A"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 1 1 4 0v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></g>
+      <text x="78" y="38" font-size="16" fill="#FBF3EC">LinkedIn</text>
+      <text x="78" y="58" font-size="12" fill="#A98F8B">[linkedin]</text>
+    </g>
+  
+  
+</svg>

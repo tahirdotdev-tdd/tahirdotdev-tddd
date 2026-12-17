@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="296" height="84" viewBox="0 0 296 84" role="img" aria-label="Email">
+  <title>Email</title>
+  <style>
+    @font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400;
+  src: url("data:font/woff2;base64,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") format("woff2");
+}
+    * { box-sizing: border-box; }
+    text { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    
+    .btn { animation: btnIn 11s ease-in-out infinite both; }
+    @keyframes btnIn {
+      0% { opacity: 0.25; }
+      14%, 85% { opacity: 1; }
+      95%, 100% { opacity: 0.25; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="294.5" height="82.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+  
+    <g class="btn" style="animation-delay:0.42s">
+      <rect x="20" y="20" width="44" height="44" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <g transform="translate(28, 28)"><svg viewBox="0 0 24 24" width="28" height="28" style="color:#E1141A"><path d="M3 6h18v12H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m3 7 9 6 9-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></g>
+      <text x="78" y="38" font-size="16" fill="#FBF3EC">Email</text>
+      <text x="78" y="58" font-size="12" fill="#A98F8B">[EMAIL]</text>
+    </g>
+  
+  
+</svg>
