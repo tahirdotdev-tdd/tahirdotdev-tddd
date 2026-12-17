@@ -55,8 +55,8 @@
   "links": [
     {
       "label": "Instagram",
-      "handle": "[@tahirhassan_hafiz]",
-      "url": "instagram.com/tahirhassan_hafiz",
+      "handle": "@tahirhassan_hafiz",
+      "url": "https://instagram.com/tahirhassan_hafiz",
       "icon": "instagram"
     },
     {
