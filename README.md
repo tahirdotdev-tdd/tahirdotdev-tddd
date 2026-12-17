@@ -56,7 +56,7 @@
   </picture>
 </a>
 
-<a href="instagram.com/tahirhassan_hafiz">
+<a href="https://instagram.com/tahirhassan_hafiz">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-instagram-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-instagram-light.svg">
