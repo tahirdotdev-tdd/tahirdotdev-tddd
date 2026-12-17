@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg">
-  <img alt="Tahir — Android developer who builds pure android apps, Lahore, Pakistan, Lahore, Pakistan" src="./profile/cards/header-light.svg" width="100%">
+  <img alt="Tahir — Android developer who builds pure android apps, Lahore, Pakistan" src="./profile/cards/header-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -41,14 +41,14 @@
   <img alt="Projects" src="./profile/cards/projects-heading-light.svg" width="100%">
 </picture>
 
-<a href="algo-rythms.vercel.app">
+<a href="https://algo-rythms.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg">
     <img alt="Algorythms: Learn DSA visually" src="./profile/cards/project-1-light.svg" width="49%">
   </picture>
 </a>
-<a href="alive-ascii.vercel.app">
+<a href="https://alive-ascii.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg">

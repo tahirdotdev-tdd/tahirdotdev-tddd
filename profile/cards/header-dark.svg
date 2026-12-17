@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="TAHIR — Android developer who builds pure android apps, Lahore, Pakistan">
-  <title>TAHIR — Android developer who builds pure android apps, Lahore, Pakistan</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="TAHIR — Android developer who builds pure android apps">
+  <title>TAHIR — Android developer who builds pure android apps</title>
   <style>
     @font-face {
   font-family: "JetBrains Mono";
@@ -54,7 +54,7 @@
     <g clip-path="url(#nameClip)">
       <rect class="sweep" x="436" y="66" width="140" height="175.5" fill="url(#sweepGrad)"/>
     </g>
-    <text x="436" y="294" font-size="22" fill="#FBF3EC">Android developer who builds pure android apps, Lahore, Pakistan</text>
+    <text x="436" y="294" font-size="22" fill="#FBF3EC">Android developer who builds pure android apps</text>
     <text x="436" y="330" font-size="16" fill="#A98F8B">Lahore, Pakistan</text>
     <text x="436" y="366" font-size="14" fill="#E1141A">@tahirdotdev-tdd</text>
   
