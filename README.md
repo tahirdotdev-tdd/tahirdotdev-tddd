@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/header-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/cards/header-light.svg">
-  <img alt="TAHIR — Android developer who builds pure android apps, Lahore, Pakistan" src="./profile/cards/header-light.svg" width="100%">
+  <img alt="Tahir — Android developer who builds pure android apps, Lahore, Pakistan, Lahore, Pakistan" src="./profile/cards/header-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -41,35 +41,36 @@
   <img alt="Projects" src="./profile/cards/projects-heading-light.svg" width="100%">
 </picture>
 
-<a href="github.com/tahirdotdev-tdd/algo-rythms">
+<a href="algo-rythms.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-1-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-1-light.svg">
-    <img alt="Algorythms: A place to learn DSA with beautiful visuals" src="./profile/cards/project-1-light.svg" width="49%">
+    <img alt="Algorythms: Learn DSA visually" src="./profile/cards/project-1-light.svg" width="49%">
   </picture>
 </a>
-<a href="github.com/tahirdotdev-tdd/alive-ascii">
+<a href="alive-ascii.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/project-2-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/project-2-light.svg">
-    <img alt="Alive Ascii: Image to ASCII to GIF converter" src="./profile/cards/project-2-light.svg" width="49%">
+    <img alt="Alive ASCII: Turn your images to alive ASCII GIF" src="./profile/cards/project-2-light.svg" width="49%">
   </picture>
 </a>
-<a href="instagram.com/tahirhasssan_hafiz">
+
+<a href="instagram.com/tahirhassan_hafiz">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-instagram-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-instagram-light.svg">
     <img alt="Instagram" src="./profile/cards/link-instagram-light.svg" width="23%">
   </picture>
 </a>
-<a href="https://github.com/tahirdotdev-tdd">
+<a href="https://github.com/tahirdotdev-tdd/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-github-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-github-light.svg">
     <img alt="GitHub" src="./profile/cards/link-github-light.svg" width="23%">
   </picture>
 </a>
-<a href="linkedin.com/in/tahirhassan-hafiz">
+<a href="https://linkedin.com/in/tahirhassan-hafiz">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/link-linkedin-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/cards/link-linkedin-light.svg">
